@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+chrome_profile*/
+logs/
+debug/
+
+output*.json
+output*.csv
